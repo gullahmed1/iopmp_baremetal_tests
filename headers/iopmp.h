@@ -1,0 +1,69 @@
+
+#define IOPMP_BASE_ADDR                 0x00200000
+
+#define RVIOPMP_VERSION_OFFSET          0x0000
+#define RVIOPMP_IMPLID_OFFSET           0x0004
+#define RVIOPMP_HWCFG0_OFFSET           0x0008
+#define RVIOPMP_HWCFG1_OFFSET           0x000C
+#define RVIOPMP_HWCFG2_OFFSET           0x0010
+#define RVIOPMP_ENTRYOFFSET_OFFSET      0x0014
+#define RVIOPMP_HWCFG_USER_OFFSET       0x002C
+#define RVIOPMP_MDSTALL_OFFSET          0x0030
+#define RVIOPMP_MDSTALLH_OFFSET         0x0034
+#define RVIOPMP_RRIDSCP_OFFSET          0x0038
+#define RVIOPMP_MDLCK_OFFSET            0x0040
+#define RVIOPMP_MDLCKH_OFFSET           0x0044
+#define RVIOPMP_MDCFGLCK_OFFSET         0x0048
+#define RVIOPMP_MDCFGLCKH_OFFSET        0x004C
+#define RVIOPMP_ERR_CFG_OFFSET          0x0060
+#define RVIOPMP_ERR_INFO_OFFSET         0x0064
+#define RVIOPMP_ERR_REQADDR_OFFSET      0x0068
+#define RVIOPMP_ERR_REQADDRH_OFFSET     0x006C
+#define RVIOPMP_ERR_REQID_OFFSET        0x0070
+#define RVIOPMP_ERR_MFR_OFFSET          0x0074
+#define RVIOPMP_ERR_MSIADDR_OFFSET      0x0078
+#define RVIOPMP_ERR_MSIADDRH_OFFSET     0x007C
+
+#define RVIOPMP_ENTRY_OFFSET            0x10000
+
+#define RVIOPMP_ERR_USER_BASE           0x0080
+#define RVIOPMP_ERR_USER(i)             (RVIOPMP_ERR_USER_BASE + (0x04 * i))
+
+#define RVIOPMP_MDCFG_BASE              0x0800
+#define RVIOPMP_MDCFG(m)                (RVIOPMP_MDCFG_BASE + (m * 0x4))
+
+#define RVIOPMP_SRCMD_EN_BASE           0x1000
+#define RVIOPMP_SRCMD_EN(s)             (RVIOPMP_SRCMD_EN_BASE + (s * 0x20))
+
+#define RVIOPMP_SRCMD_ENH_BASE          0x1004
+#define RVIOPMP_SRCMD_ENH(s)            (RVIOPMP_SRCMD_ENH_BASE + (s * 0x20))
+
+#define RVIOPMP_SRCMD_PERM_BASE         0x1000
+#define RVIOPMP_SRCMD_PERM(s)           (RVIOPMP_SRCMD_PERM_BASE + (s * 0x20))
+
+#define RVIOPMP_SRCMD_PERMH_BASE        0x1004
+#define RVIOPMP_SRCMD_PERMH(s)          (RVIOPMP_SRCMD_PERMH_BASE + (s * 0x20))
+
+#define RVIOPMP_SRCMD_R_BASE            0x1008
+#define RVIOPMP_SRCMD_R(s)              (RVIOPMP_SRCMD_R_BASE + (s * 0x20))
+
+#define RVIOPMP_SRCMD_RH_BASE           0x100C
+#define RVIOPMP_SRCMD_RH(s)             (RVIOPMP_SRCMD_RH_BASE + (s * 0x20))
+
+#define RVIOPMP_SRCMD_W_BASE            0x1010
+#define RVIOPMP_SRCMD_W(s)              (RVIOPMP_SRCMD_W_BASE + (s * 0x20))
+
+#define RVIOPMP_SRCMD_WH_BASE           0x1014
+#define RVIOPMP_SRCMD_WH(s)             (RVIOPMP_SRCMD_WH_BASE + (s * 0x20))
+
+#define RVIOPMP_ENTRY_ADDR_BASE         RVIOPMP_ENTRY_OFFSET
+#define RVIOPMP_ENTRY_ADDR(i)           (RVIOPMP_ENTRY_ADDR_BASE + (i * 0x10))
+
+#define RVIOPMP_ENTRY_ADDRH_BASE        RVIOPMP_ENTRY_OFFSET + 0x4
+#define RVIOPMP_ENTRY_ADDRH(i)          (RVIOPMP_ENTRY_ADDRH_BASE + (i * 0x10))
+
+#define RVIOPMP_ENTRY_CFG_BASE          RVIOPMP_ENTRY_OFFSET + 0x8
+#define RVIOPMP_ENTRY_CFG(i)            (RVIOPMP_ENTRY_CFG_BASE + (i * 0x10))
+
+#define RVIOPMP_ENTRY_USER_CFG_BASE     RVIOPMP_ENTRY_OFFSET + 0xC
+#define RVIOPMP_ENTRY_USER_CFG(i)       (RVIOPMP_ENTRY_USER_CFG_BASE + (i * 0x10))
